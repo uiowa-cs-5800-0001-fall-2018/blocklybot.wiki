@@ -1,2 +1,2 @@
-* Switch block that lets the user map the phrase to a function or series of steps
+* Switch block that lets the user map phrases to functions or series of steps
 * "Formatted input" block that gets a version of the user's input that is automatically formatted, e.g. converted to lowercase
