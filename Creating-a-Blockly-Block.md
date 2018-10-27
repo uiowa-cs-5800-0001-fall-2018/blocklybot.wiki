@@ -4,7 +4,7 @@ This process assumes you have created a block using the [Blockly Developer Tools
 
 1. If performing this process in Visual Studio, enable the "Show All Files" option button in the "Solution Explorer" toolbar (this button looks like three files). 
 
-![Show All Files option circled in red](https://msdnshared.blob.core.windows.net/media/MSDNBlogsFS/prod.evol.blogs.msdn.com/CommunityServer.Blogs.Components.WeblogFiles/00/00/01/01/78/metablogapi/6138.show-all-files-button_thumb_03451F36.jpg)
+![Show All Files option circled in red](https://i.stack.imgur.com/NmkhK.png)
 
 2. Navigate to the "BotBuilder.Web/google-blockly/" folder - this folder will look grayed out inside Visual Studio.
 3. Navigate to the "blocks" subfolder and add a new .js file with your custom block's block definition. Look at sms.js for an example. This step tells Blockly the "definition" of the block that you want to create.
