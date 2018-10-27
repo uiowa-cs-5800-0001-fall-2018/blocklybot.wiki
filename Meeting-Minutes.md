@@ -1,7 +1,8 @@
 # Meeting 25 October 2018  
+
 "Reading Documentation" Jira tickets up on the Jira site to provide some good resources for the IDEs, languages, concepts, etc. we're using  
-Meeting minutes will likely move to the "blockly bot" repository so we can have everything in one place  
-Same is true for other wiki pages, including a new one on some common Visual Studio stumbling blocks and basic troubleshooting  
+
+Meeting minutes will likely move to the "blockly bot" repository so we can have everything in one place. Same is true for other wiki pages, including a new one on some common Visual Studio stumbling blocks and basic troubleshooting  
   
 ### Action Items:  
 - [ ] Check out new Jira tickets  
