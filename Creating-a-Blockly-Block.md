@@ -11,4 +11,4 @@ This process assumes you have created a block using the [Blockly Developer Tools
 4. Next, navigate to the "generators/javascript" subfolder and add a new .js file with your custom block's generator stub. Look at sms.js for an example. This step tells Blockly how to convert your block to JavaScript.
 5. You will also need to add your new custom blocks to the toolbox. Open the "BotBuilder.Web/Views/Sharted/_ToolboxPartial.cshtml" file and add a `<block type="##BLOCK_TYPE##"></block>` inside the appropriate category, replacing ##BLOCK_TYPE## with the type property from your block definition.
 6. Run the "BotBuilder.Web/google-blockly/build.py" script in a Python 2 environment. This needs to be run each time you update the "blocks" or "generators" code, because the blockly files are not updated automatically.
-7. Start the project and try out your new custom block!
+7. Start the project in Visual Studio and try out your new custom block!
