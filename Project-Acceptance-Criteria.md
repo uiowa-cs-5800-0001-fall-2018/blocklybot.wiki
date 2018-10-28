@@ -1,8 +1,9 @@
-* Appointment Scheduling
+* Appointment Scheduling (Patient/Customer Perspective)
   * [ ] **As a** patient/customer **I want** to see open appointment times **So that** I can choose an open time that works for me
   * [ ] **As a** patient/customer **I want** to receive appointment reminders **So that** I don't miss my appointment
   * [ ] **As a** patient/customer **I want** my appointment reminders to be via text or email **So that** I can get them on whatever device is convenient for me
   * [ ] **As a** patient/customer **I want** to be given the option to switch from chat bot interaction to agent interaction **So that** I can get answers to more complex scheduling questions
+* Appointment Scheduling (Business Owner/Doctor Perspective)
   * [ ] **As a** business owner/doctor **I want** to allow my users the option of switching to agent interaction **So that** they can discuss more complex appointment details
   * [ ] **As a** business owner/doctor **I want** to build an appointment-scheduling chat bot **So that** appointment scheduling can be done remotely and easily
   * [ ] **As a** doctor **I want** to see when a patient is scheduled **So that** I can prepare for their appointment
