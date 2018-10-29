@@ -1,2 +1,1 @@
-TODO
-https://dev.to/adnanrahic/getting-started-with-aws-lambda-and-nodejs-1kcf
+Lambda functions are executable units of code hosted by Amazon Web Services. Here is a [thorough introduction](https://dev.to/adnanrahic/getting-started-with-aws-lambda-and-nodejs-1kcf) to Lambda functions, including creating the function, testing it, and using API Gateway to make the Lambda function publicly available.
