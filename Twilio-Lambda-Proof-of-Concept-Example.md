@@ -1,4 +1,4 @@
-`exports.handler = (event, context, callback) => {
+```exports.handler = (event, context, callback) => {
     const twilio_request = {}
     const body_array = event.body.split('&')
     for (var i = 0; i < body_array.length; i++){
@@ -29,4 +29,4 @@
       headers: {"content-type": "application/xml"},
       body: response_message
     })
-};`
+};```
