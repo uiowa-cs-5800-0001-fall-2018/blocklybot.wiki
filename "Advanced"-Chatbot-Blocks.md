@@ -1,4 +1,4 @@
-* Switch block that lets the user map phrases to functions or series of steps
+ * Switch block that lets the user map phrases to functions or series of steps
 * "Formatted input" block that gets a version of the user's input that is automatically formatted, e.g. converted to lowercase
 * Natural language processing, e.g. date processing (Callum)
 * Blocks to store information (strings) like a dictionary. Could store them in DynamoDB.
@@ -35,8 +35,6 @@ Sara: Thank you. Goodbye.
 
 ## Sample Appointment Scheduling Conversation 2:
 
-
-
 Receptionist: Good morning, Hair Design.
 
 Kate: Can I make an appointment with Michelle, please?
@@ -60,3 +58,46 @@ Kate: It’s Kate Smith.
 Receptionist: Ok Kate, we’ll see you at 4pm on Saturday.
 
 Kate: Thanks. Bye.
+
+---
+
+## TODO
+
+Client: <text hair to ##PHONE_NUMBER##>
+
+##PHONE_NUMBER##: Hair Design, Inc. Choose an option.
+1 - appt with Nicole
+2 - appt with Michelle
+3 - see stores hours
+
+Client: 2
+
+Receptionist: Select service.
+1 - Hair cut
+2 - Coloring
+3 - etc...
+
+Kate: Yes.
+
+Receptionist: When do you want to come in?
+
+Kate: Do you have something on Saturday afternoon?
+
+Receptionist: Yes, is 4pm ok?
+
+Kate: Yes, that’s fine.
+
+Receptionist: What’s you name, please?
+
+Kate: It’s Kate Smith.
+
+Receptionist: Ok Kate, we’ll see you at 4pm on Saturday.
+
+Kate: Thanks. Bye.
+
+
+---
+
+## Appointment-specific Blocks
+
+* 
