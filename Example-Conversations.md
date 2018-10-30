@@ -86,3 +86,6 @@ Kate: It’s Kate Smith.
 Receptionist: Ok Kate, we’ll see you at 4pm on Saturday.
 
 Kate: Thanks. Bye.
+
+# Example of a real appointment scheduling bot: 
+http://mindbowser.com/appointment-scheduling-bot/  
