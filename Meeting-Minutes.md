@@ -1,3 +1,12 @@
+# Meeting 29 October 2018  
+Visual Studio now configured the same on Windows and Mac (Gaurav's laptop was the first mac to be converted, so his machine will good for reference)  
+Harley and Rae working on Advanced blocks (not sure what the criteria are - asking Aleksey tonight)  
+Acceptance criteria are good overall, but need things that are higher level   
+  
+Action Items:  
+- [ ] Create example conversations  
+- [ ] Create higher-level blocks (ex: request and process user phone number)  
+  
 # Meeting 25 October 2018  
 
 "Reading Documentation" Jira tickets up on the Jira site to provide some good resources for the IDEs, languages, concepts, etc. we're using  
