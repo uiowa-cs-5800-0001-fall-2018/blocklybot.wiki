@@ -1,3 +1,8 @@
+# Meeting 5 November 2018  
+Demo day next week!  
+Action Items:  
+- [ ] Everyone add your updates to the appropriate wiki page(s)  
+  
 # Meeting 29 October 2018  
 Visual Studio now configured the same on Windows and Mac (Gaurav's laptop was the first mac to be converted, so his machine will good for reference)  
 Harley and Rae working on Advanced blocks (not sure what the criteria are - asking Aleksey tonight)  
