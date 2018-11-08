@@ -1,3 +1,16 @@
+# Meeting 8 November 2018  
+Harley has been working on making an SDK for AWS - lambda functions can now be automatically created  
+Rae has been working on "extended conversation" blocks that will allow users to ask-for-and-respond-to customer inputs  
+Harley has been working on calendar blocks too  
+Things to consider:  
+* Should we create more "extended conversation" blocks, or would it be better/more useful to provide users with some good example projects? Maybe video/step-through tutorials? 
+* We would need to include logic/processing abilities into "extended conversation" blocks to make them work the way we want them to - look into Shadow Blocks  
+  
+Action Items:  
+- [ ] Look into Jira-assigned integrations, if you haven't already
+- [ ] Update wiki page(s) with integration work  
+- [ ] Ponder "Things to Consider" and discuss/explore options  
+  
 # Meeting 5 November 2018  
 Demo day next week!  
 Action Items:  
