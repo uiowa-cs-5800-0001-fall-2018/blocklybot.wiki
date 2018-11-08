@@ -17,3 +17,9 @@ From this screen select a name for your app and click "create app"
 From the configuration page of the new app, select "Event subscriptions" from the side panel and toggle the event subscriptions on, and then click the "Add a bot user" button:
 ![event subscriptions 1](https://s3.us-east-2.amazonaws.com/software-fundamentals-images/images-for-slack-integration-wiki/Screen+Shot+2018-11-07+at+9.22.38+PM.png)
 ![event subscription 2](https://s3.us-east-2.amazonaws.com/software-fundamentals-images/images-for-slack-integration-wiki/Screen+Shot+2018-11-07+at+9.23.51+PM.png)
+
+On the next page select a name for the bot user and make it appear always online:
+![create bot](https://s3.us-east-2.amazonaws.com/software-fundamentals-images/images-for-slack-integration-wiki/Screen+Shot+2018-11-07+at+9.24.57+PM.png)
+
+Now under the "subscribe to bot events" category on the "Event subscriptions" tab add a message.im event to your bot:
+![message event](https://s3.us-east-2.amazonaws.com/software-fundamentals-images/images-for-slack-integration-wiki/Screen+Shot+2018-11-07+at+9.26.10+PM.png)
