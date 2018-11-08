@@ -6,4 +6,4 @@ TODO
 
 ## Integration Notes
 
-TODO
+# 1.) Create slack app and bot
