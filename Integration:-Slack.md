@@ -27,3 +27,5 @@ Now under the "subscribe to bot events" category on the "Event subscriptions" ta
 ###  2.) Create an AWS lambda function to handle messages
 ###  3.) Use AWS API Gateway to create an HTTP endpoint for your lambda function
 ###  4.) Connect your Slack bot to your AWS HTTP endpoint
+Under the event subscriptions tab of your Slack channel's settings, add the URL for your AWS API gateway:
+![event subscription api](https://s3.us-east-2.amazonaws.com/software-fundamentals-images/images-for-slack-integration-wiki/Screen+Shot+2018-11-07+at+10.31.33+PM.png)
