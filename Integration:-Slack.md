@@ -23,3 +23,7 @@ On the next page select a name for the bot user and make it appear always online
 
 Now under the "subscribe to bot events" category on the "Event subscriptions" tab add a message.im event to your bot:
 ![message event](https://s3.us-east-2.amazonaws.com/software-fundamentals-images/images-for-slack-integration-wiki/Screen+Shot+2018-11-07+at+9.26.10+PM.png)
+
+###  2.) Create an AWS lambda function to handle messages
+###  3.) Use AWS API Gateway to create an HTTP endpoint for your lambda function
+###  4.) Connect your Slack bot to your AWS HTTP endpoint
