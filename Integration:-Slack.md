@@ -29,3 +29,4 @@ Now under the "subscribe to bot events" category on the "Event subscriptions" ta
 ###  4.) Connect your Slack bot to your AWS HTTP endpoint
 Under the event subscriptions tab of your Slack channel's settings, add the URL for your AWS API gateway:
 ![event subscription api](https://s3.us-east-2.amazonaws.com/software-fundamentals-images/images-for-slack-integration-wiki/Screen+Shot+2018-11-07+at+10.31.33+PM.png)
+Slack will not send requests to this API until it has been verified with a challenge. Slack will send a post request to your API with a randomly generated string it puts in the "challenge" field of the request. Your lambda function needs to detect when this field is present and echo the string back in the body of the HTTP response.
