@@ -8,3 +8,6 @@ TODO
 1) In order to create, reddit integrated bot, you need to have a reddit account which will allow you to create a new app, go to www.reddit.com  click the sign up button top right corner.
 ![create account](https://user-images.githubusercontent.com/43153333/48310674-3f7f7300-e558-11e8-82ae-dd0ddf0e73f1.png)
 
+
+2)	After creating an account,  go to the preference or go to this URL https://www.reddit.com/prefs/apps (NB: you need to login here) click the preference on the top right corner then click create a new app left bottom 
+![client_id](https://user-images.githubusercontent.com/43153333/48310696-9ab16580-e558-11e8-99d7-793c4448039a.png)
