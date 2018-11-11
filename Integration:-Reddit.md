@@ -26,3 +26,5 @@ subreddit = reddit.subreddit('blockly or any subreddit')
 
 4)	Now we can get our reddit API client key, client Secret 
 ![client_id](https://user-images.githubusercontent.com/43153333/48310732-65594780-e559-11e8-8215-2d32c392da2d.png)
+
+Using the Python Reddit API Wrapper (praw), we can communicate with reddit.
