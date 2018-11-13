@@ -1,3 +1,15 @@
+# Check-ins 12/13 November 2018  
+* Harley working on Calendar blocks/interfacing with Google Calendar
+* Cal working on Slack integrations  
+* Rae working on extended conversations blocks
+* Gaurav and Siddarth working on FB Messenger integration  
+Some other ideas that will be nice if we can get to them:  
+- Front page images   
+- Demo window in work space/developer tools  
+- Demo documentation   
+- Cloning projects (would require database interactions)   
+- "Public" projects available on front page   
+    
 # Meeting 8 November 2018  
 Harley has been working on making an SDK for AWS - lambda functions can now be automatically created  
 Rae has been working on "extended conversation" blocks that will allow users to ask-for-and-respond-to customer inputs  
