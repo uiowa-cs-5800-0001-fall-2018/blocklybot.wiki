@@ -10,28 +10,28 @@ TODO
 
 //contents of index.js files for webhook programming
 //to create a webhook for facebook messenger api
-'''
 
+```
 'use strict';
 
 const
   express=require('express'),
   bodyparser=require('body-parser'),
   app=express().use(bodyparser.json());
-'''
+```
 
 //set up server port at 5000
 
-'''
+```
 app.listen(process.env.PORT||5000, ()=> console.log("webhook listening"));
-'''
+```
 
 
 
 
 //now put webhook end point get method
 
-'''
+```
 app.get('/webhook', (req, res) => {
 
   // Your verify token. Should be a random string.
@@ -59,9 +59,9 @@ app.get('/webhook', (req, res) => {
   }
 });
 
-'''
+```
 //now put up a webhook endpoint post method
-'''
+```
 app.post('/webhook',(req,res)=>{
 
   let body = req.body;
@@ -87,7 +87,7 @@ app.post('/webhook',(req,res)=>{
 
 
 })
-'''
+```
 //commands to be executed after
 // 1. node index.js
 // 2.  curl -X GET "localhost:5000/webhook?hub.verify_token=Oskred&hub.challenge=CHALLENGE_ACCEPTED&hub.mode=subscribe"
