@@ -93,6 +93,12 @@ app.post('/webhook',(req,res)=>{
 // 2.  curl -X GET "localhost:5000/webhook?hub.verify_token=Oskred&hub.challenge=CHALLENGE_ACCEPTED&hub.mode=subscribe"
 // 3.  curl -H "Content-Type: application/json" -X POST "localhost:5000/webhook" -d '{"object": "page", "entry": [{"messaging": [{"message": "Hello World"}]}]}'
 
+//Not a part of code: Something i found in Stack Overflow Regarding webhook integration and Callback URLs:
+
+"Once upon a time, there was an authorize callback. So, your question is perfectly reasonable.
+
+Facebook has removed it from the app settings form. So probably it is gone for good, but I have not seen any "official" word on the matter. (i.e. zero heads up that the feature is going away.)" I'll see of any other possibility
+
 
 
 TODO
