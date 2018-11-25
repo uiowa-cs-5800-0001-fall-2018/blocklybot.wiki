@@ -1,7 +1,7 @@
 # Twitter Integration
 
 ## Proof of Concept
-
+Example of sending message to users as direct message.
 ```js
 const T = require("./Twit.js");
 const my_user_name = require("../config").userName;
@@ -59,8 +59,10 @@ module.exports = AutoDM;
 
 3) After creating the app, there will be a tab named "Keys and Access Tokens", scroll down and click Create my access token. That’s it, now you should have your Consumer Key and Consumer Secret, as well as your Access Token and Access Token Secret.
 
-4) Create an AWS lambda function to handle messages.
+4) Store these newly generated keys somewhere. In future, they will be entered in our app as environment variables because directly typing the api keys in source code is discouraged (security issues).
 
-5) Use AWS API Gateway to create an HTTP endpoint for your lambda function.
+5) Create an AWS lambda function to handle messages.
 
-6) Connect your Slack bot to your AWS HTTP endpoint.
+6) Use AWS API Gateway to create an HTTP endpoint for your lambda function.
+
+7) Connect your twitter bot to your AWS HTTP endpoint.
