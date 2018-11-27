@@ -1,3 +1,11 @@
+# Breugger's Meeting  
+* Several things left to do:  
+    * Add content to "About" page, describing the team and the goal of BotBuilder
+    * Add content to the "Contact" page, describing how to get in touch with the BotBuilder team (maybe link this page to the "About" page)
+    * Add content to the "Docs" page, describing custom blocks and what they do/are used for. This will be more involved than the other two pages, and will allow contributions from several people  
+    * Add content to the "Confirm Email" page, generated when a user successfully confirms their email. This could be anything, really, including useful next steps, javascript elements to interact with, etc. 
+    * Add to slides (see the "Project Presentation Checklist" from a recent FSE email)  
+    
 # After class meeting 26 November 2018  
 * Check Slack for "bootstrap chat window" example  
 * New blocks being added  
