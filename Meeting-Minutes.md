@@ -1,3 +1,8 @@
+# After class meeting 26 November 2018  
+* Check Slack for "bootstrap chat window" example  
+* New blocks being added  
+* Front-end more fleshed out   
+  
 # Check-ins 12/13 November 2018  
 * Harley working on Calendar blocks/interfacing with Google Calendar
 * Cal working on Slack integrations  
