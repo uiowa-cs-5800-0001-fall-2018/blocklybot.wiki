@@ -162,4 +162,49 @@ run(reloader=True, port=8088)
 ```
 
 
+This is a node.js code using node package messenger-bot. 
+Run:
+``` npm install messenger-bot``` 
+in project directory and the required node modules would be installed. The functionality of the code is yet to be confirmed. However, it creates an HTTP end point at '/'.
+
+
+```
+// this is another javascript file using package messenger-bot
+
+'use strict'
+
+const http=require('http')
+const bot1=require('messenger-bot')
+```
+//declaring variables for bot
+```
+let bot = new bot1(
+    {
+        token: '<Your_Page_Token>',
+        verify: 'Oskred'
+    }
+) 
+
+bot.on('error', (err) => {
+    console.log(err.message)
+  })
+  
+  bot.on('message', (payload, reply) => {
+    let text = payload.message.text
+  
+    bot.getProfile(payload.sender.id, (err, profile) => {
+      if (err) throw err
+  
+      reply({ text }, (err) => {
+        if (err) throw err
+  
+        console.log(`Echoed back to ${profile.first_name} ${profile.last_name}: ${text}`)
+      })
+    })
+  })
+  
+  http.createServer(bot.middleware()).listen(3000) //Listen at port 3000
+
+```
+
 TODO
