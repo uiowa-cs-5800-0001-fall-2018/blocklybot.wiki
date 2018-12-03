@@ -1,4 +1,13 @@
-# Breugger's Meeting  
+# Presentation Prep - 3 December 2018  
+* Everyone's checked through the slides to make sure they make sense  
+* Demo directly linked to the slides, so the transition should be pretty smooth  
+  
+# Presentation Prep and Code Review - 2 December 2018  
+* Slides mostly complete - everyone check them out/update them  
+* Code mostly working - just a few issues to be resolved  
+* Most front-end content has been updated and is ready to go  
+  
+# Breugger's Meeting - 29 November 2018  
 * Several things left to do:  
     * Add content to "About" page, describing the team and the goal of BotBuilder
     * Add content to the "Contact" page, describing how to get in touch with the BotBuilder team (maybe link this page to the "About" page)
